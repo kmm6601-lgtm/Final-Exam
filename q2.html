@@ -3,12 +3,18 @@
 
 <head>
     <style>
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap');
+        #answer {
+            color: red;
+            height: 2em;
+            font-family: 'Dancing Script', cursive;
+        }
     </style>
 </head>
 
 <body>
     <h1>The magic 8 ball</h1>
-    <input /><br />
+    <input placeholder="ask me anything" /><br />
     <x-magic />
     <script>
         class Magic8Ball extends HTMLElement{
